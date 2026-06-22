@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDAMSHETY EDUCATION</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+}
+
+header{
+background:linear-gradient(135deg,#0057b8,#00a8ff);
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:600;
+}
+
+.hero{
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1600');
+background-size:cover;
+background-position:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#ff9800;
+color:white;
+padding:15px 35px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#e68900;
+}
+
+.section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+color:#003366;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin:15px 0;
+color:#0057b8;
+}
+
+.features{
+background:white;
+}
+
+.feature-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.feature{
+background:#f5f7fb;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+.lang{
+background:white;
+color:#0057b8;
+padding:8px 15px;
+border-radius:20px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">EDAMSHETY EDUCATION</div>
+
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#">المراحل التعليمية</a>
+<a href="#">المواد</a>
+<a href="#">الاختبارات</a>
+<a href="#">المكتبة</a>
+<a href="#">تواصل معنا</a>
+</nav>
+
+<div class="lang">AR | EN</div>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>مرحباً بك في EDAMSHETY EDUCATION</h1>
+<p>منصة تعليمية مجانية لجميع المراحل التعليمية</p>
+<a href="#" class="btn">ابدأ التعلم الآن</a>
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">المراحل التعليمية</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>المرحلة الابتدائية</h3>
+<p>شروحات وتمارين واختبارات لجميع الصفوف.</p>
+</div>
+
+<div class="card">
+<h3>المرحلة الإعدادية</h3>
+<p>دروس وملخصات واختبارات تفاعلية.</p>
+</div>
+
+<div class="card">
+<h3>المرحلة الثانوية</h3>
+<p>مراجعات نهائية وبنك أسئلة شامل.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section features">
+<h2 class="section-title">مميزات المنصة</h2>
+
+<div class="feature-box">
+
+<div class="feature">
+<h3>اختبارات إلكترونية</h3>
+<p>تصحيح تلقائي ونتائج فورية.</p>
+</div>
+
+<div class="feature">
+<h3>مكتبة PDF</h3>
+<p>ملخصات ومراجعات لجميع المواد.</p>
+</div>
+
+<div class="feature">
+<h3>بنك أسئلة</h3>
+<p>آلاف الأسئلة التدريبية.</p>
+</div>
+
+<div class="feature">
+<h3>تعلم مجاني</h3>
+<p>المحتوى متاح لجميع الطلاب.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2 class="section-title">أحدث المواد</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>التاريخ</h3>
+<p>شرح ومراجعات واختبارات.</p>
+</div>
+
+<div class="card">
+<h3>الجغرافيا</h3>
+<p>ملخصات وأسئلة تدريبية.</p>
+</div>
+
+<div class="card">
+<h3>اللغة الإنجليزية</h3>
+<p>شرح الوحدات والتدريبات.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 EDAMSHETY EDUCATION - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
